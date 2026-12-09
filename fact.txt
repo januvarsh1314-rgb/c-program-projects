@@ -1,0 +1,13 @@
+
+#include <stdio.h>
+int main() {
+    int i,n1,fact=1;
+    //printf("enter value n1,n2:");
+    scanf("%d",&n1);
+    for(i=1;i<=n1;i++){
+        fact = fact*i;
+    }    printf("%d",fact);
+    
+
+    return 0;
+}
