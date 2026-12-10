@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main() {
+    int i,n,a=0,b=1,f=0;
+    //printf("enter value n1,n2:");
+    scanf("%d",&n);
+    for(i=1;i<=n;i++){
+        f=f+a;
+        a=b;
+        b=f;
+        printf("%d",f);
+    }    
+    
+     
+    return 0;
+}
