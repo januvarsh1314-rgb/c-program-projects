@@ -1,0 +1,24 @@
+#include <stdio.h>
+#include <math.h>
+void main() {
+    int n,temp,ct=0,rem=0,res=0;
+    
+    scanf("%d",&n);
+    temp=n;
+    while(n!=0){
+        ct++;
+        n=n/10;
+    }
+    n=temp;
+    while(n!=0){
+        rem=n%10;
+        rem= round(pow(rem,ct));
+        res=res+rem;
+        n=n/10;
+    }
+    if(temp==res){
+        printf("\nit is amstrong");
+    }else{
+    printf("\nit is not");
+
+    }
