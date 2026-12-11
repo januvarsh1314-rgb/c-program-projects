@@ -1,0 +1,14 @@
+#include <stdio.h>
+int fact(int n,int res){
+    if(n==0){
+    return res ;
+        }
+   res=res*n; 
+   n--;
+   fact(n,res);
+ 
+}  
+void main() {
+int n=5,res=1;
+printf("%d",fact(n,res));    
+}
