@@ -1,0 +1,34 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+#include <unistd.h>
+void reset_password(){
+    int newpass,mob,otp,userotp;
+    printf("\nTo reset the password\nEnter the phone no:");
+    scanf("%d",&mob);
+    printf("\nThe OTP is sent to phone no ");
+}
+void resend(){
+    int newpass,mob,otp,userotp;
+    srand(time(0));
+    otp=10000+rand()%9000;
+    printf("OTP:%d",otp);
+    printf("\nEntre the otp:");
+    scanf("%d",&userotp);
+    if(otp==userotp){
+        printf("\nEnter the new password:");
+        scanf("%d",&newpass);
+        printf("\npassword reset successfully");
+        return;
+    }else{
+         printf("\nworng OTP ");
+         printf("\nWaiting for 30 seconds...\n");
+         sleep(30);
+        printf("\nOTP is resent");
+         resend();
+    }
+}
+int main() {
+reset_password();
+resend();
+}
