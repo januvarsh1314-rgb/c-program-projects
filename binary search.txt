@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+int main() {
+int arr[]={1,2,3,4,5,6,7,8};
+int size= sizeof(arr)/sizeof(arr[0]);
+            int f,low=0,high= size-1,mid=0,flag=0;
+   printf("enter the element to find :");
+    scanf("%d",&f);
+    while(low<=high){
+        mid=(low+high)/2;
+        if(arr[mid]==f){
+            flag=1;
+            printf("%d index position of the element\n ",mid);
+            break;
+        }
+        if(arr[mid]>f){
+            high=mid-1;
+            
+        }else{
+            low=mid+1;
+        }
+    }
+        if(flag==1){
+            printf("\nyes");
+            
+        }else{
+        printf(" no");
+        }
+    return 0;
+}
