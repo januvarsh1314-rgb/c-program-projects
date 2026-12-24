@@ -1,0 +1,22 @@
+#include <stdio.h>
+void in_j(int n,int j){
+    if(n==j){
+        return;
+    }
+    printf("* ");
+   in_j(n,j+1);
+}
+void out_i(int n,int i,int j){
+    if(n==i){
+        return;
+    }
+    in_j(n,j);
+    printf("\n");
+    j++;
+    out_i(n,i+1,j);
+}
+void main() {
+int n=5,i=0,j=0;
+out_i(n,i,j);
+    
+}
