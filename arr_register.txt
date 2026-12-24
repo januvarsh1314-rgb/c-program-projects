@@ -1,0 +1,45 @@
+#include <stdio.h>
+
+int main() {
+    int n;
+    printf("\nEnter the student count:");
+    scanf("%d",&n);
+int arr[n];
+    int i,j,ch,enter;
+     for( i=0;i<n;i++){
+        printf("\nEnter the register number:");
+         scanf("%d",&arr[i]);
+     }
+     int temp=0,find;
+    int len=sizeof(arr)/sizeof(arr[0]);
+    printf("\nfind the register number:");
+    scanf("%d",&find);
+    for( i=0;i<n;i++){
+        if(arr[i]==find){
+         temp=1;
+            }
+        }
+    if(temp==1){
+      printf("\nfound");
+        }
+        else{
+            printf("\n Not found\n for register choose:1\nfor exit choose:2\n");
+            scanf("%d",&ch);
+            if(ch==1){
+                if(len==n){
+                    printf("No space for register!\n now we expanded the space");
+                    printf("\nenter the value:");
+                    scanf("%d",enter);
+                    arr[len+1]=enter;
+                    for(i=0;i<len;i++){
+                        printf("%d",arr[i]);
+                           }
+                    }
+            }else{
+                return 0;
+            }
+            
+           }
+        
+    return 0;
+}
